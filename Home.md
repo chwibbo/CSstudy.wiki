@@ -4,8 +4,9 @@
 
 # 멤버
 ## 김진아
-이미지
-[개인 블로그 및 노션](http://www.google.co.kr/).
+![92143119](https://user-images.githubusercontent.com/92143119/218963495-8f102490-e0f5-40b5-80e3-0ddbad1cbe8c.jpg)
+
+[노션](https://mikaniz.notion.site/CS-Study-90e0de0c2eee44eea58bc8e8c7bf6ad6)
 
 ## 김태현
 이미지 
