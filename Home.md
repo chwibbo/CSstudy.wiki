@@ -17,7 +17,7 @@
 
 ## 오수연
 이미지 
-[개인 블로그 및 노션](http://www.google.co.kr/).
+[노션](https://mulberry-locket-f56.notion.site/4feee6d4a80b4b638b78ee3012ab0a8f?v=29abb10aac9c459e981c98570d9e096d).
 
 ## 이승민
 이미지 
