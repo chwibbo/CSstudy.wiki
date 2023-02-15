@@ -13,7 +13,7 @@
 [개인 블로그 및 노션](http://www.google.co.kr/).
 
 ## 박승수
-이미지 
+이미지 (https://avatars.githubusercontent.com/u/69618305?s=400&u=003da17babc8163b6f3b203d9543f55525b5bc9e&v=4)
 [노션](https://dull-metatarsal-7ca.notion.site/7ec332c6a5d7433ba28d0a6e55d9aea3).
 
 ## 오수연
