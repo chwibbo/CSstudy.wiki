@@ -25,7 +25,7 @@
 
 ## 임혜지
 이미지 
-[개인 블로그 및 노션](http://www.google.co.kr/).
+[개인 블로그 및 노션](https://auspicious-tarsier-5d3.notion.site/CS-8265074bba0246b5be4db0316190940c).
 
 ## 조성찬
 이미지 
