@@ -14,7 +14,7 @@
 
 ## 박승수
 이미지 
-[개인 블로그 및 노션](http://www.google.co.kr/).
+[노션](https://dull-metatarsal-7ca.notion.site/7ec332c6a5d7433ba28d0a6e55d9aea3).
 
 ## 오수연
 이미지 
