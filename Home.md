@@ -15,7 +15,7 @@
 ## 박승수
 ![69618305](https://user-images.githubusercontent.com/69618305/219220412-7c325031-af0f-46b0-a50f-a4e8b97bc538.jpeg)
 
-[노션](https://dull-metatarsal-7ca.notion.site/7ec332c6a5d7433ba28d0a6e55d9aea3).
+[노션](https://dull-metatarsal-7ca.notion.site/7ec332c6a5d7433ba28d0a6e55d9aea3)
 
 ## 오수연
 이미지 
