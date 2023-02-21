@@ -5,18 +5,21 @@
 내용 채워넣기
 </div>
 </details>
+
 <details>
 <summary>메모리 단편화</summary>
 <div markdown="1">
 내용 채워넣기
 </div>
 </details>
+
 <details>
 <summary>장점</summary>
 <div markdown="1">
 내용 채워넣기
 </div>
 </details>
+
 <details>
 <summary>단점</summary>
 <div markdown="1">
@@ -33,18 +36,21 @@
 내용 채워넣기
 </div>
 </details>
+
 <details>
 <summary>메모리 단편화</summary>
 <div markdown="1">
 내용 채워넣기
 </div>
 </details>
+
 <details>
 <summary>장점</summary>
 <div markdown="1">
 내용 채워넣기
 </div>
 </details>
+
 <details>
 <summary>단점</summary>
 <div markdown="1">
@@ -59,18 +65,21 @@
 내용 채워넣기
 </div>
 </details>
+
 <details>
 <summary>메모리 단편화</summary>
 <div markdown="1">
 내용 채워넣기
 </div>
 </details>
+
 <details>
 <summary>장점</summary>
 <div markdown="1">
 내용 채워넣기
 </div>
 </details>
+
 <details>
 <summary>단점</summary>
 <div markdown="1">
@@ -79,11 +88,14 @@
 </details>
 
 ## MMU와 TLB의 역할
+<details>
 <summary>MMU</summary>
 <div markdown="1">
 내용 채워넣기
 </div>
 </details>
+
+<details>
 <summary>TLB</summary>
 <div markdown="1">
 내용 채워넣기
@@ -97,6 +109,7 @@
 내용 채워넣기
 </div>
 </details>
+
 <details>
 <summary>윈도우</summary>
 <div markdown="1">
