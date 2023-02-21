@@ -120,3 +120,15 @@
 ## 각자 찾아본 추가적인 정보
 서로 알려줄만한 정보들 추가적으로 찾은뒤
 서로 취합하기
+
+# 키워드별 개인 정리 링크
+|이름|링크|
+|------|---|
+|강병선|[개인 블로그 및 노션](http://www.google.co.kr/).|
+|김진아|[개인 블로그 및 노션](http://www.google.co.kr/).|
+|김태현|[개인 블로그 및 노션](http://www.google.co.kr/).|
+|박승수|[개인 블로그 및 노션](http://www.google.co.kr/).|
+|오수연|[개인 블로그 및 노션](http://www.google.co.kr/).|
+|이승민|[개인 블로그 및 노션](http://www.google.co.kr/).|
+|임혜지|[개인 블로그 및 노션](http://www.google.co.kr/).|
+|조성찬|[개인 블로그 및 노션](http://www.google.co.kr/).|
