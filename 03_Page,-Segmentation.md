@@ -124,7 +124,7 @@
 # 키워드별 개인 정리 링크
 |이름|링크|
 |------|---|
-|강병선|[개인 블로그 및 노션](http://www.google.co.kr/).|
+|강병선|[개인 블로그 및 노션](https://purrfect-fisherman-d0b.notion.site/03-Page-Segmentation-d3d10d31e26749959c31d85727147031).|
 |김진아|[개인 블로그 및 노션](http://www.google.co.kr/).|
 |김태현|[개인 블로그 및 노션](http://www.google.co.kr/).|
 |박승수|[개인 블로그 및 노션](http://www.google.co.kr/).|
