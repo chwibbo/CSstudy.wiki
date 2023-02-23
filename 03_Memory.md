@@ -117,6 +117,57 @@
 </div>
 </details>
 
+
+
+# 가상 메모리
+<details>
+<summary>가상메모리란?</summary>
+<div markdown="1">
+내용 채워넣기
+</div>
+</details>
+
+## Page 교체 알고리즘
+<details>
+<summary>LRU</summary>
+<div markdown="1">
+내용 채워넣기
+</div>
+</details>
+<details>
+<summary>LFU</summary>
+<div markdown="1">
+내용 채워넣기
+</div>
+</details>
+<details>
+<summary>FIFO</summary>
+<div markdown="1">
+내용 채워넣기
+</div>
+</details>
+<details>
+<summary>OPT</summary>
+<div markdown="1">
+내용 채워넣기
+</div>
+</details>
+
+## OS에서는 무슨 방법을 사용하고 있을까?
+<details>
+<summary>리눅스</summary>
+<div markdown="1">
+내용 채워넣기
+</div>
+</details>
+
+<details>
+<summary>윈도우</summary>
+<div markdown="1">
+내용 채워넣기
+</div>
+</details>
+
 ## 각자 찾아본 추가적인 정보
 서로 알려줄만한 정보들 추가적으로 찾은뒤
 서로 취합하기
