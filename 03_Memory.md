@@ -180,6 +180,6 @@
 |김태현|[개인 블로그 및 노션](http://www.google.co.kr/).|
 |박승수|[개인 블로그 및 노션](http://www.google.co.kr/).|
 |오수연|[개인 블로그 및 노션](http://www.google.co.kr/).|
-|이승민|[개인 블로그 및 노션](http://www.google.co.kr/).|
+|이승민|[개인 블로그 및 노션](https://woolly-cello-7e1.notion.site/Paging-Segmentation-c033cb19809b4c2b8f04dfd11e8ef5c6).|
 |임혜지|[개인 블로그 및 노션](http://www.google.co.kr/).|
 |조성찬|[개인 블로그 및 노션](http://www.google.co.kr/).|
