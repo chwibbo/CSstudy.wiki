@@ -1,4 +1,6 @@
 ## OIS 7 Layer & TCP/IP 4 Layer
+
+### OIS 7 Layer
 <details>
 <summary>응용 계층</summary>
 <div markdown="1">
@@ -48,8 +50,45 @@
 </div>
 </details>
 
+### TCP/IP 4 Layer
+<details>
+<summary>응용 계층</summary>
+<div markdown="1">
+내용 채워넣기
+</div>
+</details>
 
-## TCP/UDP
+<details>
+<summary>전송 계층</summary>
+<div markdown="1">
+내용 채워넣기
+</div>
+</details>
+
+<details>
+<summary>인터넷 계층</summary>
+<div markdown="1">
+내용 채워넣기
+</div>
+</details>
+
+<details>
+<summary>네트워크 인터페이스 계층</summary>
+<div markdown="1">
+내용 채워넣기
+</div>
+</details>
+
+### 캡슐화(Encapsulation) & 역캡슐화(Decapsulation) 
+<details>
+<summary>개념 설명</summary>
+<div markdown="1">
+내용 채워넣기
+</div>
+</details>
+
+
+## TCP & UDP
 
 ### TCP
 <details>
