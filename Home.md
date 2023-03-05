@@ -32,3 +32,7 @@
 ## 조성찬
 이미지 
 [개인 블로그 및 노션](http://www.google.co.kr/).
+
+## 강병선
+이미지 
+[개인 블로그 및 노션](https://purrfect-fisherman-d0b.notion.site/8b032a73e3c943118d073ffb039c7023).
