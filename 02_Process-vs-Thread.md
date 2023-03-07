@@ -17,5 +17,5 @@
 |박승수|[개인 블로그 및 노션](http://www.google.co.kr/).|
 |오수연|[개인 블로그 및 노션](http://www.google.co.kr/).|
 |이승민|[개인 블로그 및 노션](http://www.google.co.kr/).|
-|임혜지|[개인 블로그 및 노션](http://www.google.co.kr/).|
+|임혜지|[개인 블로그 및 노션](https://auspicious-tarsier-5d3.notion.site/332757c583064531b227344cb9149458).|
 |조성찬|[개인 블로그 및 노션](http://www.google.co.kr/).|
