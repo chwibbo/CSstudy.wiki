@@ -1,6 +1,6 @@
-## OIS 7 Layer & TCP/IP 4 Layer
+## OSI 7 Layer & TCP/IP 4 Layer
 
-### OIS 7 Layer
+### OSI 7 Layer
 <details>
 <summary>응용 계층</summary>
 <div markdown="1">
