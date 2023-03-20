@@ -177,7 +177,7 @@
 |------|---|
 |강병선|[개인 블로그 및 노션](https://purrfect-fisherman-d0b.notion.site/03-Page-Segmentation-d3d10d31e26749959c31d85727147031).|
 |김진아|[개인 블로그 및 노션](http://www.google.co.kr/).|
-|김태현|[개인 블로그 및 노션](http://www.google.co.kr/).|
+|김태현|[개인 블로그 및 노션](https://acute-bike-af4.notion.site/03_Memory-c5ee1d79394642c2903732f6c4c300ba).|
 |박승수|[개인 블로그 및 노션](http://www.google.co.kr/).|
 |오수연|[개인 블로그 및 노션](http://www.google.co.kr/).|
 |이승민|[개인 블로그 및 노션](https://woolly-cello-7e1.notion.site/Paging-Segmentation-c033cb19809b4c2b8f04dfd11e8ef5c6).|
